@@ -1,0 +1,165 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg-color);
+  color: var(--text-color);
+  transition: background 0.3s, color 0.3s;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Light & Dark mode */
+:root {
+  --bg-color: #f4f6f9;
+  --text-color: #222;
+  --card-bg: #fff;
+  --accent: #4CAF50;
+  --shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+body.dark {
+  --bg-color: #121212;
+  --text-color: #eee;
+  --card-bg: #1e1e1e;
+  --accent: #00C853;
+  --shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+#theme-toggle {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: var(--accent);
+  color: #fff;
+  font-size: 1.1rem;
+  box-shadow: var(--shadow);
+  transition: transform 0.2s;
+}
+#theme-toggle:hover {
+  transform: scale(1.05);
+}
+
+/* Sections as cards */
+section {
+  background: var(--card-bg);
+  padding: 20px;
+  border-radius: 16px;
+  margin-bottom: 25px;
+  box-shadow: var(--shadow);
+}
+
+/* Dashboard grid */
+#dashboard {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  text-align: center;
+}
+
+#dashboard div {
+  background: var(--bg-color);
+  padding: 15px;
+  border-radius: 12px;
+  font-weight: 600;
+  box-shadow: inset 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Form styling */
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr auto;
+  gap: 12px;
+}
+
+form input, form select, form button {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+form button {
+  background: var(--accent);
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+form button:hover {
+  background: #388e3c;
+  transform: scale(1.03);
+}
+
+/* Chart section */
+#charts {
+  text-align: center;
+}
+#charts canvas {
+  max-width: 350px;
+  margin: 0 auto;
+}
+
+/* Transactions */
+#transaction-list {
+  list-style: none;
+  margin-top: 15px;
+}
+
+#transaction-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--bg-color);
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  box-shadow: inset 0 2px 6px rgba(0,0,0,0.1);
+}
+
+#transaction-list li span {
+  font-weight: 500;
+}
+
+#transaction-list button {
+  background: transparent;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+#transaction-list button:hover {
+  color: red;
+}
+
+/* Insights */
+#insights {
+  border-left: 6px solid var(--accent);
+}
+
+#insight-msg {
+  margin-top: 10px;
+  font-weight: 500;
+  font-size: 1rem;
+}
